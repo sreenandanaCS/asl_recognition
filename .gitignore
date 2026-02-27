@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+
+# Virtual env
+venv/
+.venv/
+env/
+
+# Data / datasets (you have raw_dataset/ and data/)
+raw_dataset/
+data/
+datasets/
+
+# Model artifacts (you have models/)
+models/**/*.h5
+models/**/*.tflite
+models/**/*.ckpt
+models/**/*.pth
+models/**/*.onnx
+*.h5
+*.tflite
+*.ckpt
+*.pth
+*.onnx
+
+# Logs / outputs
+logs/
+outputs/
+*.log
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
